@@ -1,0 +1,11 @@
+.env
+shared/radius-sql/
+shared/ossl35/
+shared/wireguard-client.conf
+shared/openwrt-configurations.txt
+shared/pq-radius.sh
+shared/pq-client.sh
+server.ext
+*.key
+*.csr
+*.srl

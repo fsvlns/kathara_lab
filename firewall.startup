@@ -1,0 +1,13 @@
+#!/bin/ash
+mkdir -p /var/log
+
+# gateways
+ip addr replace 10.1.10.1/24 dev eth0.10
+ip addr replace 10.1.20.1/24 dev eth0.20
+ip addr replace 10.1.30.1/24 dev eth0.30
+
+ip link set eth0.10 up
+ip link set eth0.20 up
+ip link set eth0.30 up
+
+echo "Firewall gateway"
